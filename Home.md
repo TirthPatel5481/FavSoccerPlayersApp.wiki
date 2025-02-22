@@ -4,7 +4,7 @@ Version Control: Why Git?
 Source control (also known as version control) is a system that tracks changes in a project’s files and code over time. It allows multiple developers to work together efficiently while maintaining a history of all changes.
 
 2 What Type of Source Control Am I Using?
-For this project, I am using Git, which is a **distributed version control system (DVCS).
+For this project, I am using Git, which is a distributed version control system (DVCS).
 
 3 Why Did I Choose Git Over Other Version Control Tools?
 There are several version control systems available, including SVN (Subversion), Mercurial, and Perforce. However, Git is the most popular and widely used system because of the following reasons:
